@@ -119,4 +119,8 @@ The point being demonstrated is architectural: capable revenue-cycle AI can run 
 
 ## License
 
-MIT. Use freely with attribution.
+The original application source in this revision is licensed under the [Apache License, Version 2.0](LICENSE) (`Apache-2.0`).
+
+Earlier revisions carried an MIT statement in the README. Those terms remain available for copies obtained under that grant.
+
+Separately licensed components, model weights, datasets and media retain their own terms. The license does not grant rights to use third party branding or imply endorsement.
